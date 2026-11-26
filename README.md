@@ -1,2 +1,5 @@
-# gurp-docs
-Docs for the fictional Gurp Protocol (website research)
+# Gurp Protocol docs
+
+Gurp is a fictional brand used for website research. Nothing here is a real product.
+
+Welcome to the docs.
